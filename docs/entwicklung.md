@@ -94,6 +94,8 @@ stammt.
 
 ## Geprüft
 
+**17.12.2026 · 0.10.2, M55-Spielraum (Tag `v0.10.2`)** — geteilte Blöcke ohne Kommentare eingebettet, Zierlinien aus Kommentaren; acorn-AST vorher/nachher gleich bis auf Version (und Kernstempel). Abschlusslauf `karten-20261217-000912-75d7d6` 49/49 grün (1747 Node-Tests), `--beleg-pruefen` gleich (5c173a857bb4); Bildvergleich Volllauf vorher `karten-20261216-222724-ae04f0` gegen nachher `karten-20261216-230140-beb75b`: 3055/3055 Bilder pixelgleich.
+
 **24.11.2026 · main (kein Release, Bundle unverändert), Nachholetappe J2 (#1347)** — Kontrast/Touch im compact-contract auf der Kartenfläche (M26), Dialoge/Editoren bei 360/390 (M76). Abschlusslauf `karten-20261124-124054-53d328` 58/58 grün, Bildprüfung ok, Beleg gleich.
 
 **24.11.2026 · 0.10.1, Nachholetappe J (#1330, Tag `v0.10.1`)** — echte MDI-Symbole in den Renderskripten (M79), Abstand Symbol→Titel 12 px (M61); Baselines nach Sichtprüfung neu. Abschlusslauf `karten-20261124-104659-fea696` grün (58/58, Volllauf, 2752 Node-Tests), `--beleg-pruefen` gleich; Bilder am Bild geprüft (Sonnet).
